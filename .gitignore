@@ -1,0 +1,11 @@
+# hartmann-hq local ignores (f8e2bd)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.coverage
